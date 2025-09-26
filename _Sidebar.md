@@ -1,5 +1,3 @@
 Documents
-
 Events
-
 People
