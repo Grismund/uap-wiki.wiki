@@ -1,3 +1,3 @@
-Documents
-Events
-People
+- Documents
+- Events
+- People
